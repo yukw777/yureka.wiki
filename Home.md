@@ -8,3 +8,8 @@
 * https://www.365chess.com/top-chess-players.php
 * https://chess-db.com/public/execute.jsp?age=99&sex=a&countries=all
 * http://www.kingbase-chess.net/
+
+# Example games
+## V1
+* https://lichess.org/ZVNISkbu/black
+* https://lichess.org/f2LtvlHS/white
