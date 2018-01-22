@@ -16,3 +16,4 @@
 * https://lichess.org/bkHpn3oT/white
 ## V2
 * https://lichess.org/WHkd4NN7/black
+* https://lichess.org/HxuMTYPW/black
